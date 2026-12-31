@@ -1,0 +1,50 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arnbg\\OneDrive\\Documents\\C\u002B\u002B\\xBoxOnline\\XBOX_ONLINE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65A0D276-AE39-4553-8372-2B67F6B18767}|XBOX_ONLINE\\XBOX_ONLINE.vcxproj|C:\\Users\\arnbg\\OneDrive\\Documents\\C\u002B\u002B\\xBoxOnline\\XBOX_ONLINE\\XBOX_ONLINE\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{65A0D276-AE39-4553-8372-2B67F6B18767}|XBOX_ONLINE\\XBOX_ONLINE.vcxproj|solutionrelative:XBOX_ONLINE\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\arnbg\\OneDrive\\Documents\\C\u002B\u002B\\xBoxOnline\\XBOX_ONLINE\\XBOX_ONLINE\\main.c",
+              "RelativeDocumentMoniker": "XBOX_ONLINE\\main.c",
+              "ToolTip": "C:\\Users\\arnbg\\OneDrive\\Documents\\C\u002B\u002B\\xBoxOnline\\XBOX_ONLINE\\XBOX_ONLINE\\main.c",
+              "RelativeToolTip": "XBOX_ONLINE\\main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-31T14:16:14.64Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
